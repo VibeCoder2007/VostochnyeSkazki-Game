@@ -1,6 +1,6 @@
-<img align="right" width="112" src="shawarma.png" alt="Шаурма в красной обёртке">
-
 # Восточные сказки
+
+<img align="right" width="112" src="shawarma.png" alt="Шаурма в красной обёртке">
 
 **[Скачать установщик для Windows x64](https://github.com/VibeCoder2007/VostochnyeSkazki-Game/releases/latest/download/VostochnyeSkazki-Setup.exe)**<br>
 Полная версия 1.2.0 · Один игрок или компания до четырёх человек
